@@ -8,11 +8,11 @@ Attach 2 to 10 supplier quotations, type `/quotation-evaluation`, and Claude ret
 - **Payment terms**: each supplier's terms scored from the buyer's side, with the money at risk before delivery
 - **Weighted evaluation**: price 50% · technical 20% · payment 15% · delivery 10% · warranty 5%, with charts
 - **Recommendation**: who to proceed with and why, the 1-2-3 ranking, negotiation points and conditions before the PO
-- **Notes, clarifications and an approval / sign-off block**
+- **Notes and clarifications**: risks, observations and questions for suppliers
 
 It reads PDFs, scans, photos, Excel, Word or pasted text, normalises currencies and missing scope, catches arithmetic errors in quotations, and flags risks such as full advance payment, short validity or abnormally low bids.
 
-The report is designed as an award dossier: a dark cover with the recommended supplier and a brass award seal carrying the score, binder-style section tabs down the page edge, Harvey-ball compliance matrix, and a timeline showing when money leaves against when the goods arrive.
+The report is designed as an award dossier in baby blue and navy: a blue cover with the recommended supplier and an award stamp carrying the score, binder-style section tabs down the page edge, Harvey-ball compliance matrix, and a timeline showing when money leaves against when the goods arrive.
 
 | Sample A: identical products | Sample B: different products |
 |---|---|
@@ -43,7 +43,7 @@ Budget KWD 21,000, needed within 3 weeks, PR-2026-0412.
 ## Install in Claude Code
 
 ```bash
-git clone https://github.com/<your-account>/quotation-evaluation-skill.git
+git clone https://github.com/papyruskwt-web/quotation-evaluation-skill.git
 cp -r quotation-evaluation-skill/quotation-evaluation ~/.claude/skills/
 ```
 
@@ -82,7 +82,7 @@ examples/                        sample quotations, sample reports, previews
 
 ## بالعربي
 
-سكيل لـClaude يخدم فرق المشتريات. ترفق من 2 إلى 10 عروض أسعار وتكتب `/quotation-evaluation`، ويطلع لك Claude تقرير PDF ملوّن ومرتب، جاهز تعرضه على اللجنة. التقرير فيه بريف عن الطلب، ومقارنة الأسعار بالجرافات، ومطابقة المواصفات والـBOQ، وتقييم شروط الدفع من منظور المشتريات، وتقييم موزون، وتوصية بالمورد مع المبررات والترتيب، ونقاط للتفاوض، وملاحظات، وجدول توقيعات للاعتماد.
+سكيل لـClaude يخدم فرق المشتريات. ترفق من 2 إلى 10 عروض أسعار وتكتب `/quotation-evaluation`، ويطلع لك Claude تقرير PDF ملوّن ومرتب، جاهز تعرضه على اللجنة. التقرير فيه بريف عن الطلب، ومقارنة الأسعار بالجرافات، ومطابقة المواصفات والـBOQ، وتقييم شروط الدفع من منظور المشتريات، وتقييم موزون، وتوصية بالمورد مع المبررات والترتيب، ونقاط للتفاوض، وملاحظات واستيضاحات مطلوبة من الموردين.
 
 **طريقة التركيب:** نزّل ملف `dist/quotation-evaluation.zip`. بعدين من إعدادات Claude فعّل *Code execution*، وارفع الملف من *Plugins → Upload plugin* أو من *Customize → Skills → Upload a skill*.
 
